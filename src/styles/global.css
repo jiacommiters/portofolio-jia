@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #36cf17;
+  --color-background-light: #FDFDFB;
+  --color-background-dark: #142111;
+  --color-sage-soft: #e8f5e5;
+  --font-display: "Manrope", sans-serif;
+  --radius-DEFAULT: 0.5rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+  --radius-full: 9999px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Manrope", sans-serif;
+}
+
+.hero-blur {
+  background: radial-gradient(circle at center, rgba(54, 207, 23, 0.15) 0%, rgba(253, 253, 251, 0) 70%);
+}

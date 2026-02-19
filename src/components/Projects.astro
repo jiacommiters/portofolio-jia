@@ -1,0 +1,97 @@
+---
+import { projects } from "../data/projects";
+
+const featuredProject = projects.find((p) => p.featured);
+const otherProjects = projects.filter((p) => !p.featured);
+---
+
+<section class="py-24" id="projects">
+    <div class="max-w-6xl mx-auto px-6">
+        <h2 class="text-3xl font-bold mb-12 text-slate-900 dark:text-white">
+            Featured Projects
+        </h2>
+
+        {
+            featuredProject && (
+                <div class="group relative bg-slate-100 dark:bg-white/5 backdrop-blur-sm rounded-3xl overflow-hidden border border-slate-200 dark:border-white/10 mb-12 hover:border-primary/30 transition-all duration-500">
+                    <div class="grid lg:grid-cols-2">
+                        <div class="p-12 flex flex-col justify-center">
+                            <span class="text-primary font-bold tracking-widest text-xs uppercase mb-4">
+                                {featuredProject.category}
+                            </span>
+                            <h3 class="text-3xl font-extrabold mb-4 text-slate-900 dark:text-white">
+                                {featuredProject.title}
+                            </h3>
+                            <p class="text-slate-600 dark:text-slate-400 mb-6 text-lg">
+                                {featuredProject.description}
+                            </p>
+                            <div class="flex flex-wrap gap-3 mb-8">
+                                {featuredProject.tech.map((t) => (
+                                    <span class="text-xs font-bold px-3 py-1 bg-white dark:bg-slate-800 rounded-md shadow-sm">
+                                        {t}
+                                    </span>
+                                ))}
+                            </div>
+                            <div class="flex gap-6">
+                                <a
+                                    class="flex items-center gap-2 text-slate-900 dark:text-white font-bold hover:text-primary transition-colors"
+                                    href={featuredProject.liveUrl ?? "#"}
+                                >
+                                    <span class="material-symbols-outlined">
+                                        launch
+                                    </span>{" "}
+                                    View Project
+                                </a>
+                                <a
+                                    class="flex items-center gap-2 text-slate-900 dark:text-white font-bold hover:text-primary transition-colors"
+                                    href={featuredProject.githubUrl ?? "#"}
+                                >
+                                    <span class="material-symbols-outlined">
+                                        code
+                                    </span>{" "}
+                                    GitHub
+                                </a>
+                            </div>
+                        </div>
+                        <div class="relative min-h-[400px] bg-primary/5 p-8 lg:p-12">
+                            <div class="w-full h-full bg-white dark:bg-slate-950 rounded-xl shadow-2xl overflow-hidden group-hover:scale-[1.03] transition-transform duration-500">
+                                <img
+                                    alt={featuredProject.title}
+                                    class="w-full h-full object-cover"
+                                    src={featuredProject.image}
+                                />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            )
+        }
+
+        <div class="grid md:grid-cols-2 gap-12">
+            {
+                otherProjects.map((project) => (
+                    <div class="group">
+                        <div class="rounded-2xl overflow-hidden mb-6 bg-slate-100 dark:bg-white/5 backdrop-blur-sm border border-slate-200 dark:border-white/10">
+                            <img
+                                alt={project.title}
+                                class="w-full aspect-video object-cover group-hover:scale-105 transition-transform duration-500"
+                                src={project.image}
+                            />
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">{project.title}</h3>
+                        <p class="text-slate-600 dark:text-slate-400 mb-4 leading-relaxed">
+                            {project.description}
+                        </p>
+                        <div class="flex gap-4">
+                            {project.tech.map((t) => (
+                                <span class="text-xs font-bold text-slate-400">
+                                    {t}
+                                </span>
+                            ))}
+                        </div>
+                    </div>
+                ))
+            }
+        </div>
+    </div>
+</section>

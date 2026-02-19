@@ -1,0 +1,29 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Navbar from "../components/Navbar.astro";
+import Hero from "../components/Hero.astro";
+import About from "../components/About.astro";
+import BeyondCode from "../components/BeyondCode.astro";
+import Skills from "../components/Skills.astro";
+import Projects from "../components/Projects.astro";
+import Contact from "../components/Contact.astro";
+import Footer from "../components/Footer.astro";
+import BackgroundDecoration from "../components/BackgroundDecoration.astro";
+---
+
+<Layout title="Jia – Product-Focused Developer">
+	<!-- Page-level glow: fixed to viewport top, never clipped by section backgrounds -->
+	<div
+		class="fixed top-0 left-1/2 -translate-x-1/2 w-full h-[900px] hero-blur pointer-events-none -z-10"
+	>
+	</div>
+	<Navbar />
+	<Hero />
+	<About />
+	<BeyondCode />
+	<Skills />
+	<Projects />
+	<Contact />
+	<Footer />
+	<BackgroundDecoration />
+</Layout>

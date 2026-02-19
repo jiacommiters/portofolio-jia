@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Jia - Product-Focused Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#36cf17",
+                        "background-light": "#FDFDFB",
+                        "background-dark": "#142111",
+                        "sage-soft": "#e8f5e5",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; }
+        .hero-blur {
+            background: radial-gradient(circle at center, rgba(54, 207, 23, 0.15) 0%, rgba(253, 253, 251, 0) 70%);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 selection:bg-primary/30">
+<!-- Navigation -->
+<nav class="sticky top-0 z-50 w-full border-b border-primary/10 bg-background-light/80 backdrop-blur-md dark:bg-background-dark/80">
+<div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+<div class="flex items-center gap-2 group cursor-pointer">
+<div class="size-8 bg-primary rounded-lg flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-xl">blur_on</span>
+</div>
+<span class="text-xl font-extrabold tracking-tight text-slate-900 dark:text-white">Jia</span>
+</div>
+<div class="hidden md:flex items-center gap-8 text-sm font-medium">
+<a class="hover:text-primary transition-colors" href="#about">About</a>
+<a class="hover:text-primary transition-colors" href="#beyond">Beyond Code</a>
+<a class="hover:text-primary transition-colors" href="#skills">Skills</a>
+<a class="hover:text-primary transition-colors" href="#projects">Projects</a>
+<a class="hover:text-primary transition-colors" href="#contact">Contact</a>
+</div>
+<a class="bg-primary text-slate-900 px-5 py-2 rounded-full text-sm font-bold hover:shadow-lg hover:shadow-primary/20 transition-all" href="#contact">
+                Hire Me
+            </a>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="relative pt-24 pb-32 overflow-hidden">
+<div class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-[600px] hero-blur -z-10"></div>
+<div class="max-w-4xl mx-auto px-6 text-center">
+<span class="inline-block px-4 py-1.5 mb-6 text-xs font-bold tracking-widest uppercase bg-primary/10 text-primary rounded-full">
+                Product-Focused Developer
+            </span>
+<h1 class="text-5xl md:text-7xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-[1.1] mb-8">
+                I turn ideas into <span class="text-primary italic">calm</span>, minimal, and performant web interfaces.
+            </h1>
+<p class="text-xl text-slate-600 dark:text-slate-400 mb-10 max-w-2xl mx-auto leading-relaxed">
+                Building structured and user-friendly digital experiences with a focus on intentionality and clean execution.
+            </p>
+<div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+<a class="w-full sm:w-auto px-8 py-4 bg-primary text-slate-900 font-bold rounded-xl shadow-xl shadow-primary/20 hover:scale-[1.02] transition-transform" href="#projects">
+                    View My Work
+                </a>
+<a class="w-full sm:w-auto px-8 py-4 border-2 border-slate-200 dark:border-slate-800 font-bold rounded-xl hover:bg-slate-50 dark:hover:bg-slate-900 transition-colors" href="#contact">
+                    Contact Me
+                </a>
+</div>
+</div>
+</section>
+<!-- About Section -->
+<section class="py-24 bg-white/50 dark:bg-slate-950/50" id="about">
+<div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
+<div class="relative group">
+<div class="absolute -inset-4 bg-primary/10 rounded-xl rotate-3 group-hover:rotate-1 transition-transform"></div>
+<div class="relative rounded-xl overflow-hidden shadow-2xl">
+<img alt="Developer Workspace" class="w-full aspect-square object-cover" data-alt="Minimalist desk setup with a laptop and a green plant" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCoOHZB1khVBWPBfZm0t1yTUYmLrB-h-MylbF65swMs_0YMVBx7zgHQEpKk5GCppcJQ75nn_ZPUEVuji1gCnwcOfKTr5SOK57DzmgN-id5_ri0WqJV_QpOcfs_RQrN9e2tB1DyUYRBBYXqV6ObWk4AQxvtY7gGfWThVlSuvGzLgfzZJbYlHPYg1fkWG6svbvAOlEKoQC6xkFFK70wMUh1jHHJzTYI9hOGAoEK3yEVbNFlXnToCmMrsme7dJ15y98o0cT5B-G90dwwIw"/>
+</div>
+</div>
+<div>
+<h2 class="text-3xl font-bold mb-6 text-slate-900 dark:text-white">Intentional Building</h2>
+<div class="space-y-6 text-lg text-slate-600 dark:text-slate-400 leading-relaxed">
+<p>
+                        I believe that great software isn't just about code—it's about empathy. Every pixel and every line of code should serve a purpose for the human on the other side of the screen.
+                    </p>
+<p>
+                        My journey in web development is driven by a passion for performance and clean typography. I don't just build features; I craft experiences that feel natural, fast, and reliable.
+                    </p>
+<div class="flex gap-4 pt-4">
+<div class="text-center">
+<div class="text-3xl font-bold text-primary">5+</div>
+<div class="text-xs uppercase tracking-wider font-bold opacity-60">Years Exp.</div>
+</div>
+<div class="w-px h-12 bg-slate-200 dark:bg-slate-800"></div>
+<div class="text-center">
+<div class="text-3xl font-bold text-primary">40+</div>
+<div class="text-xs uppercase tracking-wider font-bold opacity-60">Projects</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Beyond Code Section -->
+<section class="py-24" id="beyond">
+<div class="max-w-6xl mx-auto px-6">
+<div class="mb-16 text-center">
+<h2 class="text-3xl font-bold text-slate-900 dark:text-white mb-4">Beyond the Code</h2>
+<p class="text-slate-600 dark:text-slate-400">Core values that drive my creative process</p>
+</div>
+<div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Value Card 1 -->
+<div class="p-8 rounded-xl bg-background-light dark:bg-slate-900 border border-slate-100 dark:border-slate-800 shadow-sm hover:shadow-md transition-shadow">
+<span class="material-symbols-outlined text-primary text-4xl mb-6">architecture</span>
+<h3 class="text-xl font-bold mb-3">Structured Code</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">Clean, modular, and maintainable architectures that scale with your business needs.</p>
+</div>
+<!-- Value Card 2 -->
+<div class="p-8 rounded-xl bg-background-light dark:bg-slate-900 border border-slate-100 dark:border-slate-800 shadow-sm hover:shadow-md transition-shadow">
+<span class="material-symbols-outlined text-primary text-4xl mb-6">auto_awesome</span>
+<h3 class="text-xl font-bold mb-3">Clean UI</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">Minimalist design systems focused on clarity, hierarchy, and ease of use.</p>
+</div>
+<!-- Value Card 3 -->
+<div class="p-8 rounded-xl bg-background-light dark:bg-slate-900 border border-slate-100 dark:border-slate-800 shadow-sm hover:shadow-md transition-shadow">
+<span class="material-symbols-outlined text-primary text-4xl mb-6">rocket_launch</span>
+<h3 class="text-xl font-bold mb-3">Performance</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">Lightning-fast load times and optimized core web vitals for the best SEO.</p>
+</div>
+<!-- Value Card 4 -->
+<div class="p-8 rounded-xl bg-background-light dark:bg-slate-900 border border-slate-100 dark:border-slate-800 shadow-sm hover:shadow-md transition-shadow">
+<span class="material-symbols-outlined text-primary text-4xl mb-6">inventory_2</span>
+<h3 class="text-xl font-bold mb-3">Real-world Focus</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">Building practical tools that solve actual user problems and business pains.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Skills Section -->
+<section class="py-24 bg-slate-50 dark:bg-slate-950/20" id="skills">
+<div class="max-w-6xl mx-auto px-6">
+<h2 class="text-3xl font-bold mb-12 text-slate-900 dark:text-white">Technical Expertise</h2>
+<div class="grid md:grid-cols-3 gap-12">
+<!-- Frontend -->
+<div>
+<h3 class="text-lg font-bold mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">data_object</span> Frontend
+                    </h3>
+<div class="flex flex-wrap gap-2">
+<span class="px-4 py-2 rounded-full bg-primary/5 text-slate-700 dark:text-slate-300 border border-primary/20 text-sm font-medium">React</span>
+<span class="px-4 py-2 rounded-full bg-primary/5 text-slate-700 dark:text-slate-300 border border-primary/20 text-sm font-medium">Next.js</span>
+<span class="px-4 py-2 rounded-full bg-primary/5 text-slate-700 dark:text-slate-300 border border-primary/20 text-sm font-medium">Tailwind CSS</span>
+<span class="px-4 py-2 rounded-full bg-primary/5 text-slate-700 dark:text-slate-300 border border-primary/20 text-sm font-medium">TypeScript</span>
+<span class="px-4 py-2 rounded-full bg-primary/5 text-slate-700 dark:text-slate-300 border border-primary/20 text-sm font-medium">Astro</span>
+<span class="px-4 py-2 rounded-full bg-primary/5 text-slate-700 dark:text-slate-300 border border-primary/20 text-sm font-medium">Framer Motion</span>
+</div>
+</div>
+<!-- Backend -->
+<div>
+<h3 class="text-lg font-bold mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">terminal</span> Backend
+                    </h3>
+<div class="flex flex-wrap gap-2">
+<span class="px-4 py-2 rounded-full bg-primary/5 text-slate-700 dark:text-slate-300 border border-primary/20 text-sm font-medium">Node.js</span>
+<span class="px-4 py-2 rounded-full bg-primary/5 text-slate-700 dark:text-slate-300 border border-primary/20 text-sm font-medium">PostgreSQL</span>
+<span class="px-4 py-2 rounded-full bg-primary/5 text-slate-700 dark:text-slate-300 border border-primary/20 text-sm font-medium">Supabase</span>
+<span class="px-4 py-2 rounded-full bg-primary/5 text-slate-700 dark:text-slate-300 border border-primary/20 text-sm font-medium">Prisma</span>
+<span class="px-4 py-2 rounded-full bg-primary/5 text-slate-700 dark:text-slate-300 border border-primary/20 text-sm font-medium">GraphQL</span>
+</div>
+</div>
+<!-- Tools -->
+<div>
+<h3 class="text-lg font-bold mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">construction</span> Tools
+                    </h3>
+<div class="flex flex-wrap gap-2">
+<span class="px-4 py-2 rounded-full bg-primary/5 text-slate-700 dark:text-slate-300 border border-primary/20 text-sm font-medium">Git</span>
+<span class="px-4 py-2 rounded-full bg-primary/5 text-slate-700 dark:text-slate-300 border border-primary/20 text-sm font-medium">Figma</span>
+<span class="px-4 py-2 rounded-full bg-primary/5 text-slate-700 dark:text-slate-300 border border-primary/20 text-sm font-medium">Vercel</span>
+<span class="px-4 py-2 rounded-full bg-primary/5 text-slate-700 dark:text-slate-300 border border-primary/20 text-sm font-medium">Docker</span>
+<span class="px-4 py-2 rounded-full bg-primary/5 text-slate-700 dark:text-slate-300 border border-primary/20 text-sm font-medium">Jest</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Projects Section -->
+<section class="py-24" id="projects">
+<div class="max-w-6xl mx-auto px-6">
+<h2 class="text-3xl font-bold mb-12 text-slate-900 dark:text-white">Featured Projects</h2>
+<!-- Featured Project -->
+<div class="group relative bg-slate-100 dark:bg-slate-900 rounded-3xl overflow-hidden border border-slate-200 dark:border-slate-800 mb-12 hover:border-primary/30 transition-all duration-500">
+<div class="grid lg:grid-cols-2">
+<div class="p-12 flex flex-col justify-center">
+<span class="text-primary font-bold tracking-widest text-xs uppercase mb-4">SaaS Dashboard</span>
+<h3 class="text-3xl font-extrabold mb-4 text-slate-900 dark:text-white">Agenium Dashboard Software</h3>
+<p class="text-slate-600 dark:text-slate-400 mb-6 text-lg">
+                            Managing complex LPG operations with simplicity. A high-performance dashboard designed to streamline logistics and inventory tracking.
+                        </p>
+<div class="flex flex-wrap gap-3 mb-8">
+<span class="text-xs font-bold px-3 py-1 bg-white dark:bg-slate-800 rounded-md shadow-sm">React</span>
+<span class="text-xs font-bold px-3 py-1 bg-white dark:bg-slate-800 rounded-md shadow-sm">D3.js</span>
+<span class="text-xs font-bold px-3 py-1 bg-white dark:bg-slate-800 rounded-md shadow-sm">PostgreSQL</span>
+</div>
+<div class="flex gap-6">
+<a class="flex items-center gap-2 text-slate-900 dark:text-white font-bold hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">launch</span> View Project
+                            </a>
+<a class="flex items-center gap-2 text-slate-900 dark:text-white font-bold hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">code</span> GitHub
+                            </a>
+</div>
+</div>
+<div class="relative min-h-[400px] bg-primary/5 p-8 lg:p-12">
+<div class="w-full h-full bg-white dark:bg-slate-950 rounded-xl shadow-2xl overflow-hidden group-hover:scale-[1.03] transition-transform duration-500">
+<img alt="Software Dashboard" class="w-full h-full object-cover" data-alt="Complex data visualization dashboard with dark theme" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDAMK284hBCIiMvOn-CxXK3UKHtXnuqYNwQxsRUCajMpElSXtMCTRjwAeZ170W4L7QHwVgO-qMaRY6dmYgFoYVrjfhWwcQrz7GL27_3ltWS98qg1LzMxP25iNdvqzpRVjHMu8J8BfDdaXc3r1USPeFPKRReDxbamgMFH1D5d-8MWWcwxkQXberoZNxPNv5olrLdqW_z29h_METNa6h8RDnftpDpaST_YJqXsgcXUKCgDgITnfOP37Y96LTArPuUVe7ARuxpC-3-wwQL"/>
+</div>
+</div>
+</div>
+</div>
+<!-- Standard Project -->
+<div class="grid md:grid-cols-2 gap-12">
+<div class="group">
+<div class="rounded-2xl overflow-hidden mb-6 bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+<img alt="Company Profile" class="w-full aspect-video object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Minimalist business landing page with clean white space" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBmpRwLDhHFtVs8CIkwmLTW_mZq0tACd9qyOgsHzerBsitD51aOTke9lj1a-mxW5SxIZmSxVBPqJYhSKqzslGfntLgQZsybnMrNXujJx4xYWo8R27hxh_DtOeRbxASxEPOmqZyFiNO7H3eimOio3dcNS0DLNQvtJ1HIe-1deJ-BhT102tfYK0dwWBvINm-dUxv9zEqDmK75diGR8WSyGic788X1KxAzk8QaZFyvllv-6qVcpFDbjidwB6YxTCMh-Uz3BTOfgjR-BP8I"/>
+</div>
+<h3 class="text-xl font-bold mb-2">Company Profile – Ageenium</h3>
+<p class="text-slate-600 dark:text-slate-400 mb-4 leading-relaxed">A modern marketing site focusing on brand storytelling and clean visual identity.</p>
+<div class="flex gap-4">
+<span class="text-xs font-bold text-slate-400">Next.js</span>
+<span class="text-xs font-bold text-slate-400">GSAP</span>
+<span class="text-xs font-bold text-slate-400">Sanity CMS</span>
+</div>
+</div>
+<div class="group">
+<div class="rounded-2xl overflow-hidden mb-6 bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+<img alt="Internal Tool" class="w-full aspect-video object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Modern web application interface with colorful accents" src="https://lh3.googleusercontent.com/aida-public/AB6AXuChHmDGSqQC9Uior0X-s_6sp3pV4RSpGVk5FheZrDS2Dfh3khwHIyOxNxpJRkDMsrRgaSeT2I4hWUZB5zm5C5RgtRAr22xq_-dOv_usRgUYL4OUl2lACUZcpp_zwvsi6i_uAkrOcoTGav6oPXf1yELpmq8U4t6tO1xaic9NHieCVduGKA-Z1ng575jc2xbWzTGaM8wn3XygmAbCou33UcKFUV_zFsEvu4L_SYOf7lYNErZCh9xXXb-xKVUpbU8Ld3E1yvJHe2AXa3si"/>
+</div>
+<h3 class="text-xl font-bold mb-2">Inventory Management System</h3>
+<p class="text-slate-600 dark:text-slate-400 mb-4 leading-relaxed">Custom internal tool built for high-speed scanning and real-time stock updates.</p>
+<div class="flex gap-4">
+<span class="text-xs font-bold text-slate-400">React</span>
+<span class="text-xs font-bold text-slate-400">PWA</span>
+<span class="text-xs font-bold text-slate-400">Firebase</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-24 bg-white dark:bg-slate-950" id="contact">
+<div class="max-w-2xl mx-auto px-6 text-center">
+<h2 class="text-3xl font-bold mb-4 text-slate-900 dark:text-white">Let's work together</h2>
+<p class="text-slate-600 dark:text-slate-400 mb-12">Currently open to new projects and product collaborations.</p>
+<form class="space-y-4 text-left">
+<div>
+<input class="w-full px-6 py-4 bg-slate-50 dark:bg-slate-900 border-none rounded-xl focus:ring-2 focus:ring-primary focus:bg-white dark:focus:bg-slate-800 transition-all placeholder:text-slate-400" placeholder="Your Name" type="text"/>
+</div>
+<div>
+<input class="w-full px-6 py-4 bg-slate-50 dark:bg-slate-900 border-none rounded-xl focus:ring-2 focus:ring-primary focus:bg-white dark:focus:bg-slate-800 transition-all placeholder:text-slate-400" placeholder="Your Email" type="email"/>
+</div>
+<div>
+<textarea class="w-full px-6 py-4 bg-slate-50 dark:bg-slate-900 border-none rounded-xl focus:ring-2 focus:ring-primary focus:bg-white dark:focus:bg-slate-800 transition-all placeholder:text-slate-400" placeholder="Tell me about your project" rows="4"></textarea>
+</div>
+<button class="w-full py-4 bg-primary text-slate-900 font-bold rounded-xl shadow-lg shadow-primary/20 hover:scale-[1.01] transition-transform" type="submit">
+                    Send Message
+                </button>
+</form>
+<div class="mt-16 flex flex-col items-center gap-6">
+<div class="flex gap-8">
+<a class="text-slate-400 hover:text-primary transition-colors flex items-center gap-2" href="#">
+<svg class="w-6 h-6 fill-current" viewbox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.382 1.235-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.839 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"></path></svg>
+                        GitHub
+                    </a>
+<a class="text-slate-400 hover:text-primary transition-colors flex items-center gap-2" href="#">
+<svg class="w-6 h-6 fill-current" viewbox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"></path></svg>
+                        LinkedIn
+                    </a>
+</div>
+<div class="text-sm text-slate-400 font-medium">
+                    © 2024 Jia. Built with intention.
+                </div>
+</div>
+</div>
+</section>
+<!-- Background Decoration -->
+<div class="fixed bottom-10 right-10 z-0 pointer-events-none opacity-20 hidden lg:block">
+<span class="material-symbols-outlined text-[200px] text-primary rotate-12">spa</span>
+</div>
+</body></html>
